@@ -21,11 +21,13 @@
 <br>
 <h2> 🔨Tools </h2>
 <div class="tools">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width = 90px />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width = 100px />
 <img width = 20px />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" width = 90px />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" width = 100px />
 <img width = 20px />
-<img src="assets/kaplay-icon.png" width = 90px />
+<img src="assets/kaplay-icon.png" width = 100px />
+<img width = 20px />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/renpy/renpy-original.svg" width = 100px />      
 </div>
 
           
