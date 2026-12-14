@@ -6,7 +6,6 @@
 - 💬 Bilingual in English and Mandarin, self-learning Spanish. <br>
 - 🤖 Developing since mid-2026. <br>
 - 🔭 Currently working on Encore, a deckbuilding roguelike, inspired by my love for strategy games. <br>
--->
 
 <h2> 💻 Programming Languages </h2>
 <div class="devicons">
