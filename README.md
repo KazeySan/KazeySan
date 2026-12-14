@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align = "center"> Hi there!👋</h1>
+<p align = "center">I'm KazeySan, currently a student at Nanyang Junior College (Singapore)</p>
 
-<!--
-**KazeySan/KazeySan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<h2> About me </h2>
+- ✨ Full Stack Developer. <br>
+- 💬 Bilingual in English and Mandarin, self-learning Spanish. <br>
+- 🤖 Developing since mid-2026. <br>
+- 🔭 Currently working on Encore, a deckbuilding roguelike, inspired by my love for strategy games. <br>
 -->
+
+<h2> 💻 Programming Languages </h2>
+<div class="devicons">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width = 100px />
+  <img width = 20px />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width = 100px />
+  <img width = 20px />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width = 100px />
+  <img width = 20px />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" width = 100px />
+</div>
+<br>
+<h2> 🔨Tools </h2>
+<div class="tools">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width = 100px />
+<img width = 20px />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" width = 100px />
+</div>
+
+          
+          
+          
+          
