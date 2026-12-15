@@ -12,7 +12,7 @@
 <div class = "stats" align = "center">
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=KazeySan&layout=compact&langs_count=4&theme=moltack" />
 <img width = 20px />
-<img src="https://github-stats-extended.vercel.app/api/pin?username=KazeySan&repo=KazeySan%2F-IN-DEVELOPMENT-Deckbuilder-Game&description_lines_count=3&disable_animations=false&theme=moltack" height = 140px />
+<img src="https://github-stats-extended.vercel.app/api/pin?username=KazeySan&repo=KazeySan%2F-IN-DEVELOPMENT-Deckbuilder-Game&disable_animations=false&theme=moltack" height = 140px />
 </div>
 
 <div align="center">
