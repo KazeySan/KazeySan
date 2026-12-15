@@ -14,8 +14,8 @@
 <img width = 20px />
 <img src="https://github-stats-extended.vercel.app/api/pin?username=KazeySan&repo=KazeySan%2F-IN-DEVELOPMENT-Deckbuilder-Game&disable_animations=false&theme=moltack" height = 140px />
 <br>
-<h3>video of random card generation</h3>
-<video src = "https://github.com/user-attachments/assets/55426640-72b4-4ca9-8242-c5b512dab130" width = 100%></video>
+<h3>video of Encore movement mechanics and bullet time</h3>
+<video src = "https://github.com/user-attachments/assets/f6320638-0294-48bd-853e-89d1dfe55526" width = 100%></video>
 </div>
 
 <div align="center">
