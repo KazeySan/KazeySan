@@ -1,5 +1,6 @@
 <h1 align = "center"> Hi there!👋</h1>
-<p align = "center">I'm KazeySan, currently a student at Nanyang Junior College (Singapore)</p>
+<p align = "center">I'm KazeySan, currently a Junior College student (Singapore).</p>
+<p align = "center">I build personal games and web applications, and I treat programming as a way to bring my creative ideas to life.</p>
 <h2 align ="center"> About me </h2>
 <div align = "center">
 ✨ Full Stack Developer. <br>
@@ -15,7 +16,7 @@
 <img src="https://github-stats-extended.vercel.app/api/pin?username=KazeySan&repo=KazeySan%2F-IN-DEVELOPMENT-Deckbuilder-Game&disable_animations=false&theme=moltack" height = 140px />
 <br>
 <h3>video of Encore movement mechanics and bullet time</h3>
-<video src = "https://github.com/user-attachments/assets/f6320638-0294-48bd-853e-89d1dfe55526" width = 100%></video>
+<video src = "https://github.com/user-attachments/assets/f6320638-0294-48bd-853e-89d1dfe55526"</video>
 </div>
 
 <div align="center">
