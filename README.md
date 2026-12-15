@@ -13,6 +13,9 @@
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=KazeySan&layout=compact&langs_count=4&theme=moltack" />
 <img width = 20px />
 <img src="https://github-stats-extended.vercel.app/api/pin?username=KazeySan&repo=KazeySan%2F-IN-DEVELOPMENT-Deckbuilder-Game&disable_animations=false&theme=moltack" height = 140px />
+<br>
+<h3>video of random card generation</h3>
+<video src = "https://github.com/user-attachments/assets/55426640-72b4-4ca9-8242-c5b512dab130" width = 100%></video>
 </div>
 
 <div align="center">
