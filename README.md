@@ -15,7 +15,7 @@
 <img width = 20px />
 <img src="https://github-stats-extended.vercel.app/api/pin?username=KazeySan&repo=KazeySan%2F-IN-DEVELOPMENT-Deckbuilder-Game&disable_animations=false&theme=moltack" height = 140px />
 <br>
-<h3>video of Encore movement mechanics and bullet time</h3>
+<h3>Gameplay Preview: Movement & Bullet-Time Mechanics</h3>
 <video src = "https://github.com/user-attachments/assets/f6320638-0294-48bd-853e-89d1dfe55526"</video>
 </div>
 
