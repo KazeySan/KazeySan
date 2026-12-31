@@ -5,7 +5,7 @@
 <div align = "center">
 ✨ Full Stack Developer. <br>
 🎨 Pixel Artist for browser game Kirka.io <br>
-💬 Bilingual in English and Mandarin, self-learning Spanish. <br>
+💬 Bilingual in English and Mandarin, learning Spanish. <br>
 🔭 Currently working on Encore, a deckbuilding roguelike, inspired by my love for strategy games. 
 </div>
 <br>
